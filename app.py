@@ -1,5 +1,5 @@
 import gradio as gr
-from summarizer import summarize
+from summerizer_using_langchain import summarize
 
 gr.Interface(
     fn=summarize,
