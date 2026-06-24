@@ -7,3 +7,5 @@ gr.Interface(
     outputs=gr.Markdown(label="summary"),
     title="AI powered website summarizer",
 ).launch(share=True)
+
+
